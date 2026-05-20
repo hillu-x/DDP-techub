@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>DDP web tecnologies</title>
+<link rel="stylesheet" href="index.css" />
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">DDP WEBTECH</div>
+
+    <nav>
+      <a href="#">Home</a>
+      <a href="#team">Team</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h1>We Build <span>Modern Websites</span> For Businesses</h1>
+
+      <p>
+        We are three creative web developers passionate about building
+        modern, responsive and fast websites that help brands grow online.
+      </p>
+
+      <a href="#contact" class="btn">Hire Us</a>
+    </div>
+
+    <div class="hero-image">
+      <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200&auto=format&fit=crop" alt="web dev">
+    </div>
+  </section>
+
+  <section id="team">
+    <h1 class="title">Meet The Team</h1>
+
+    <div class="team">
+
+      <div class="card">
+        <img src="dan1.jpeg">
+        <h2>Daniel</h2>
+        <p>
+          Frontend Developer skilled in HTML, CSS and JavaScript.
+          Loves creating modern UI designs.
+        </p>
+      </div>
+
+      <div class="card">
+        <img src="david b.jpeg">
+        <h2>David</h2>
+        <p>
+          Backend Developer focused on performance,
+          databases and website security.
+        </p>
+      </div>
+
+      <div class="card">
+        <img src="peterb2.jpeg">
+        <h2>Peter</h2>
+        <p>
+         Manages projects, communicates with clients and ensures timely delivery of high-quality websites.  
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="services">
+    <h1 class="title">Our Services</h1>
+
+    <div class="services">
+
+      <div class="service-box">
+        <h3>Web Design</h3>
+        <p>Modern and beautiful website designs.</p>
+      </div>
+
+      <div class="service-box">
+        <h3>Web Development</h3>
+        <p>Fast and responsive websites for all devices.</p>
+      </div>
+
+      <div class="service-box">
+        <h3>SEO Optimization</h3>
+        <p>Improve your Google ranking and visibility.</p>
+      </div>
+
+      <div class="service-box">
+        <h3>Maintenance</h3>
+        <p>Ongoing website support and updates.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="contact">
+    <h1 class="title">Contact Us</h1>
+
+    <div class="contact">
+      <input type="text" placeholder="Your Name">
+      <input type="email" placeholder="Your Email">
+      <textarea rows="6" placeholder="Your Message"></textarea>
+
+      <button onclick="sendMessage()">Send Message</button>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 DDP WEBTECH | Design • Develop • Deliver</p>
+  </footer>
+
+  <script>
+
+function sendMessage() {
+
+    let name = document.querySelector('input[type="text"]').value;
+    let email = document.querySelector('input[type="email"]').value;
+    let message = document.querySelector('textarea').value;
+
+    let subject = "Portfolio Website Message";
+
+    let body = 
+    "Name: " + name + "%0D%0A" +
+    "Email: " + email + "%0D%0A%0D%0A" +
+    "Message:%0D%0A" + message;
+
+    window.location.href =
+    "mailto:danieldavidpeter@gmail.com?subject=" +
+    subject + "&body=" + body;
+}
+
+  </script>
+
+</body>
+</html>
